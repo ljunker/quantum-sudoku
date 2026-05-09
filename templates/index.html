@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Quantum Sudoku WFC</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Quantum Sudoku WFC</h1>
+        <p>Zellen als Superposition, Constraints als Physik, Kollaps als Solver.</p>
+      </div>
+      <div class="toolbar">
+        <button id="newBtn">Neu</button>
+        <button id="saveBtn">Speichern</button>
+        <button id="solveBtn" class="primary">Animiert lösen</button>
+      </div>
+    </header>
+
+    <section class="layout">
+      <section class="board-card">
+        <div id="board" class="board"></div>
+
+        <div class="controls">
+          <label>
+            Name
+            <input id="sudokuName" value="Untitled Sudoku">
+          </label>
+
+          <label>
+            Speed
+            <input id="speed" type="range" min="10" max="800" value="120">
+          </label>
+
+          <button id="stopBtn">Stop</button>
+        </div>
+      </section>
+
+      <aside>
+        <section class="panel">
+          <h2>Gespeicherte Sudokus</h2>
+          <div id="savedList" class="saved-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Solver Log</h2>
+          <div id="status" class="status">Bereit.</div>
+          <div id="log" class="log"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
